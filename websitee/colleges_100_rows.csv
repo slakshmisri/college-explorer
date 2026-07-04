@@ -1,0 +1,101 @@
+College_ID,College_Name,City,State,Type,NAAC_Grade,NIRF_Rank,Courses,Website
+1,Pune Government College of Technology 1,Pune,Maharashtra,Government,A+,123,"CSE,IT,ECE",https://www.college1.edu
+2,Pune Institute of Technology 2,Pune,Maharashtra,Private,A++,16,"Civil,Mechanical,EEE",https://www.college2.edu
+3,Ahmedabad Institute of Technology 3,Ahmedabad,Gujarat,Private,A,64,"MBA,BBA,BCA",https://www.college3.edu
+4,Guntur Institute of Technology 4,Guntur,Andhra Pradesh,Private,A,55,"Civil,Mechanical,EEE",https://www.college4.edu
+5,Belagavi Government College of Technology 5,Belagavi,Karnataka,Government,A++,79,"MBA,BBA,BCA",https://www.college5.edu
+6,Vellore Institute of Technology 6,Vellore,Tamil Nadu,Private,A,131,"MBA,BBA,BCA",https://www.college6.edu
+7,Pilani Government College of Technology 7,Pilani,Rajasthan,Government,A++,54,"CSE,IT,ECE",https://www.college7.edu
+8,New Delhi Institute of Technology 8,New Delhi,Delhi,Private,A+,167,"CSE,ECE,Mechanical",https://www.college8.edu
+9,Kochi Government College of Technology 9,Kochi,Kerala,Government,A++,54,"CSE,ECE,Civil",https://www.college9.edu
+10,Amritsar Government College of Technology 10,Amritsar,Punjab,Government,A++,54,"CSE,IT,ECE",https://www.college10.edu
+11,Hyderabad Government College of Technology 11,Hyderabad,Telangana,Government,A++,142,"CSE,ECE,Mechanical",https://www.college11.edu
+12,New Delhi Institute of Technology 12,New Delhi,Delhi,Private,A++,178,"CSE,AI,Data Science",https://www.college12.edu
+13,Pilani Institute of Technology 13,Pilani,Rajasthan,Private,A+,179,"CSE,ECE,Mechanical",https://www.college13.edu
+14,Mumbai Government College of Technology 14,Mumbai,Maharashtra,Government,A,65,"MBA,BBA,BCA",https://www.college14.edu
+15,New Delhi Government College of Technology 15,New Delhi,Delhi,Government,A,42,"CSE,IT,ECE",https://www.college15.edu
+16,Manipal Government College of Technology 16,Manipal,Karnataka,Government,A,136,"MBA,BBA,BCA",https://www.college16.edu
+17,New Delhi Government College of Technology 17,New Delhi,Delhi,Government,A,94,"Civil,Mechanical,EEE",https://www.college17.edu
+18,Pilani Government College of Technology 18,Pilani,Rajasthan,Government,A,103,"CSE,ECE,Mechanical",https://www.college18.edu
+19,Bengaluru Government College of Technology 19,Bengaluru,Karnataka,Government,A,62,"CSE,ECE,Civil",https://www.college19.edu
+20,New Delhi Government College of Technology 20,New Delhi,Delhi,Government,A++,10,"CSE,ECE,Mechanical",https://www.college20.edu
+21,New Delhi Institute of Technology 21,New Delhi,Delhi,Private,A+,139,"CSE,ECE,Civil",https://www.college21.edu
+22,New Delhi Government College of Technology 22,New Delhi,Delhi,Government,A,42,"CSE,ECE,Civil",https://www.college22.edu
+23,Vellore Government College of Technology 23,Vellore,Tamil Nadu,Government,A++,108,"CSE,IT,ECE",https://www.college23.edu
+24,Nashik Government College of Technology 24,Nashik,Maharashtra,Government,A++,65,"MBA,BBA,BCA",https://www.college24.edu
+25,Ludhiana Institute of Technology 25,Ludhiana,Punjab,Private,A++,111,"Civil,Mechanical,EEE",https://www.college25.edu
+26,Pilani Institute of Technology 26,Pilani,Rajasthan,Private,A,11,"CSE,IT,ECE",https://www.college26.edu
+27,Nizamabad Government College of Technology 27,Nizamabad,Telangana,Government,A,28,"Civil,Mechanical,EEE",https://www.college27.edu
+28,Guntur Government College of Technology 28,Guntur,Andhra Pradesh,Government,A+,103,"CSE,ECE,Civil",https://www.college28.edu
+29,Ludhiana Government College of Technology 29,Ludhiana,Punjab,Government,A,64,"CSE,IT,ECE",https://www.college29.edu
+30,Mysuru Government College of Technology 30,Mysuru,Karnataka,Government,A++,153,"CSE,IT,ECE",https://www.college30.edu
+31,Thiruvananthapuram Institute of Technology 31,Thiruvananthapuram,Kerala,Private,A,30,"CSE,AI,Data Science",https://www.college31.edu
+32,Guntur Government College of Technology 32,Guntur,Andhra Pradesh,Government,A+,36,"CSE,AI,Data Science",https://www.college32.edu
+33,Hyderabad Institute of Technology 33,Hyderabad,Telangana,Private,A+,112,"Civil,Mechanical,EEE",https://www.college33.edu
+34,Kota Institute of Technology 34,Kota,Rajasthan,Private,A,151,"CSE,ECE,Mechanical",https://www.college34.edu
+35,Vijayawada Government College of Technology 35,Vijayawada,Andhra Pradesh,Government,A+,199,"CSE,AI,Data Science",https://www.college35.edu
+36,Karimnagar Institute of Technology 36,Karimnagar,Telangana,Private,A,58,"CSE,ECE,Civil",https://www.college36.edu
+37,Vadodara Institute of Technology 37,Vadodara,Gujarat,Private,A,36,"CSE,IT,ECE",https://www.college37.edu
+38,Calicut Institute of Technology 38,Calicut,Kerala,Private,A+,73,"CSE,AI,Data Science",https://www.college38.edu
+39,New Delhi Institute of Technology 39,New Delhi,Delhi,Private,A++,149,"MBA,BBA,BCA",https://www.college39.edu
+40,Amritsar Institute of Technology 40,Amritsar,Punjab,Private,A++,166,"CSE,IT,ECE",https://www.college40.edu
+41,Guntur Government College of Technology 41,Guntur,Andhra Pradesh,Government,A,132,"CSE,AI,Data Science",https://www.college41.edu
+42,Vadodara Government College of Technology 42,Vadodara,Gujarat,Government,A,155,"Civil,Mechanical,EEE",https://www.college42.edu
+43,Bengaluru Government College of Technology 43,Bengaluru,Karnataka,Government,A,19,"CSE,AI,Data Science",https://www.college43.edu
+44,Tiruchirappalli Institute of Technology 44,Tiruchirappalli,Tamil Nadu,Private,A,49,"CSE,AI,Data Science",https://www.college44.edu
+45,Karimnagar Government College of Technology 45,Karimnagar,Telangana,Government,A,6,"Civil,Mechanical,EEE",https://www.college45.edu
+46,Ludhiana Government College of Technology 46,Ludhiana,Punjab,Government,A,61,"MBA,BBA,BCA",https://www.college46.edu
+47,Coimbatore Institute of Technology 47,Coimbatore,Tamil Nadu,Private,A+,72,"Civil,Mechanical,EEE",https://www.college47.edu
+48,New Delhi Institute of Technology 48,New Delhi,Delhi,Private,A++,77,"MBA,BBA,BCA",https://www.college48.edu
+49,Vadodara Institute of Technology 49,Vadodara,Gujarat,Private,A++,82,"CSE,AI,Data Science",https://www.college49.edu
+50,Surat Government College of Technology 50,Surat,Gujarat,Government,A+,108,"CSE,ECE,Mechanical",https://www.college50.edu
+51,Pune Government College of Technology 51,Pune,Maharashtra,Government,A++,83,"Civil,Mechanical,EEE",https://www.college51.edu
+52,Amritsar Government College of Technology 52,Amritsar,Punjab,Government,A+,26,"CSE,ECE,Mechanical",https://www.college52.edu
+53,Mumbai Institute of Technology 53,Mumbai,Maharashtra,Private,A,14,"CSE,IT,ECE",https://www.college53.edu
+54,Manipal Government College of Technology 54,Manipal,Karnataka,Government,A,157,"CSE,ECE,Civil",https://www.college54.edu
+55,Phagwara Government College of Technology 55,Phagwara,Punjab,Government,A,9,"CSE,IT,ECE",https://www.college55.edu
+56,Jaipur Institute of Technology 56,Jaipur,Rajasthan,Private,A+,4,"MBA,BBA,BCA",https://www.college56.edu
+57,Manipal Government College of Technology 57,Manipal,Karnataka,Government,A,39,"CSE,ECE,Mechanical",https://www.college57.edu
+58,Manipal Institute of Technology 58,Manipal,Karnataka,Private,A+,160,"CSE,ECE,Mechanical",https://www.college58.edu
+59,Tiruchirappalli Government College of Technology 59,Tiruchirappalli,Tamil Nadu,Government,A+,113,"CSE,ECE,Mechanical",https://www.college59.edu
+60,Phagwara Institute of Technology 60,Phagwara,Punjab,Private,A+,87,"MBA,BBA,BCA",https://www.college60.edu
+61,Phagwara Institute of Technology 61,Phagwara,Punjab,Private,A++,173,"Civil,Mechanical,EEE",https://www.college61.edu
+62,Amritsar Government College of Technology 62,Amritsar,Punjab,Government,A+,144,"CSE,IT,ECE",https://www.college62.edu
+63,Ludhiana Institute of Technology 63,Ludhiana,Punjab,Private,A++,156,"CSE,IT,ECE",https://www.college63.edu
+64,Vijayawada Institute of Technology 64,Vijayawada,Andhra Pradesh,Private,A++,101,"CSE,ECE,Mechanical",https://www.college64.edu
+65,Karimnagar Institute of Technology 65,Karimnagar,Telangana,Private,A++,130,"MBA,BBA,BCA",https://www.college65.edu
+66,Belagavi Government College of Technology 66,Belagavi,Karnataka,Government,A+,46,"CSE,AI,Data Science",https://www.college66.edu
+67,Hyderabad Institute of Technology 67,Hyderabad,Telangana,Private,A+,193,"MBA,BBA,BCA",https://www.college67.edu
+68,Mumbai Institute of Technology 68,Mumbai,Maharashtra,Private,A,186,"Civil,Mechanical,EEE",https://www.college68.edu
+69,New Delhi Government College of Technology 69,New Delhi,Delhi,Government,A,115,"CSE,ECE,Mechanical",https://www.college69.edu
+70,New Delhi Institute of Technology 70,New Delhi,Delhi,Private,A,75,"CSE,ECE,Mechanical",https://www.college70.edu
+71,Kochi Institute of Technology 71,Kochi,Kerala,Private,A+,198,"CSE,ECE,Civil",https://www.college71.edu
+72,Pilani Institute of Technology 72,Pilani,Rajasthan,Private,A++,116,"CSE,ECE,Civil",https://www.college72.edu
+73,Tirupati Government College of Technology 73,Tirupati,Andhra Pradesh,Government,A++,52,"CSE,IT,ECE",https://www.college73.edu
+74,Kota Government College of Technology 74,Kota,Rajasthan,Government,A,126,"CSE,ECE,Mechanical",https://www.college74.edu
+75,Vadodara Government College of Technology 75,Vadodara,Gujarat,Government,A+,143,"CSE,AI,Data Science",https://www.college75.edu
+76,New Delhi Government College of Technology 76,New Delhi,Delhi,Government,A,66,"CSE,ECE,Civil",https://www.college76.edu
+77,Kota Institute of Technology 77,Kota,Rajasthan,Private,A,194,"MBA,BBA,BCA",https://www.college77.edu
+78,Guntur Government College of Technology 78,Guntur,Andhra Pradesh,Government,A+,35,"Civil,Mechanical,EEE",https://www.college78.edu
+79,Warangal Government College of Technology 79,Warangal,Telangana,Government,A,2,"CSE,ECE,Civil",https://www.college79.edu
+80,Phagwara Government College of Technology 80,Phagwara,Punjab,Government,A++,120,"Civil,Mechanical,EEE",https://www.college80.edu
+81,Tirupati Government College of Technology 81,Tirupati,Andhra Pradesh,Government,A,145,"CSE,AI,Data Science",https://www.college81.edu
+82,Phagwara Government College of Technology 82,Phagwara,Punjab,Government,A,130,"MBA,BBA,BCA",https://www.college82.edu
+83,Amritsar Institute of Technology 83,Amritsar,Punjab,Private,A+,67,"CSE,AI,Data Science",https://www.college83.edu
+84,New Delhi Government College of Technology 84,New Delhi,Delhi,Government,A+,24,"Civil,Mechanical,EEE",https://www.college84.edu
+85,New Delhi Institute of Technology 85,New Delhi,Delhi,Private,A++,120,"CSE,IT,ECE",https://www.college85.edu
+86,Hyderabad Government College of Technology 86,Hyderabad,Telangana,Government,A+,177,"CSE,ECE,Civil",https://www.college86.edu
+87,Karimnagar Government College of Technology 87,Karimnagar,Telangana,Government,A+,22,"MBA,BBA,BCA",https://www.college87.edu
+88,Visakhapatnam Government College of Technology 88,Visakhapatnam,Andhra Pradesh,Government,A+,166,"CSE,IT,ECE",https://www.college88.edu
+89,Nagpur Institute of Technology 89,Nagpur,Maharashtra,Private,A++,150,"CSE,AI,Data Science",https://www.college89.edu
+90,Kota Government College of Technology 90,Kota,Rajasthan,Government,A,186,"CSE,ECE,Mechanical",https://www.college90.edu
+91,Visakhapatnam Government College of Technology 91,Visakhapatnam,Andhra Pradesh,Government,A+,82,"CSE,AI,Data Science",https://www.college91.edu
+92,Warangal Institute of Technology 92,Warangal,Telangana,Private,A++,54,"Civil,Mechanical,EEE",https://www.college92.edu
+93,Kochi Government College of Technology 93,Kochi,Kerala,Government,A++,60,"CSE,ECE,Civil",https://www.college93.edu
+94,Manipal Government College of Technology 94,Manipal,Karnataka,Government,A,128,"CSE,AI,Data Science",https://www.college94.edu
+95,Ahmedabad Institute of Technology 95,Ahmedabad,Gujarat,Private,A+,170,"MBA,BBA,BCA",https://www.college95.edu
+96,Surat Government College of Technology 96,Surat,Gujarat,Government,A++,26,"CSE,AI,Data Science",https://www.college96.edu
+97,Jaipur Institute of Technology 97,Jaipur,Rajasthan,Private,A++,66,"CSE,AI,Data Science",https://www.college97.edu
+98,Chennai Government College of Technology 98,Chennai,Tamil Nadu,Government,A+,26,"CSE,ECE,Mechanical",https://www.college98.edu
+99,Bengaluru Government College of Technology 99,Bengaluru,Karnataka,Government,A,128,"CSE,ECE,Mechanical",https://www.college99.edu
+100,Vadodara Government College of Technology 100,Vadodara,Gujarat,Government,A++,185,"CSE,ECE,Civil",https://www.college100.edu

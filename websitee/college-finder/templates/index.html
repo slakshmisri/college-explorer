@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Finder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="logo" href="/">College Finder</a>
+        <div class="nav-search">
+            <input id="searchInput" type="search" placeholder="Search colleges by name">
+            <button id="darkModeToggle" class="icon-button" type="button" aria-label="Toggle dark mode">☾</button>
+        </div>
+    </nav>
+
+    <main class="page-shell">
+        <section class="intro">
+            <div>
+                <p class="eyebrow">Beginner-friendly discovery</p>
+                <h1>Find colleges by location, course, rank, and type.</h1>
+            </div>
+            <p class="intro-copy">Use the filters to compare colleges quickly, then save favorites in your browser.</p>
+        </section>
+
+        <section class="filter-panel" aria-label="College filters">
+            <select id="stateFilter">
+                <option value="">All States</option>
+            </select>
+            <select id="cityFilter">
+                <option value="">All Cities</option>
+            </select>
+            <select id="courseFilter">
+                <option value="">All Courses</option>
+            </select>
+            <select id="typeFilter">
+                <option value="">Government or Private</option>
+            </select>
+            <button id="clearFilters" type="button">Clear</button>
+        </section>
+
+        <section class="results-bar">
+            <p id="resultCount">Loading colleges...</p>
+            <p id="favoritesCount">0 favorites</p>
+        </section>
+
+        <div id="loader" class="loader" aria-live="polite">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <section id="collegeGrid" class="college-grid" aria-live="polite"></section>
+
+        <section id="emptyState" class="empty-state" hidden>
+            <h2>No colleges found</h2>
+            <p>Try changing your search text or removing a filter.</p>
+        </section>
+
+        <section class="pagination" aria-label="Pagination">
+            <button id="prevPage" type="button">Previous</button>
+            <span id="pageInfo">Page 1 of 1</span>
+            <button id="nextPage" type="button">Next</button>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
